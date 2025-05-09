@@ -1,4 +1,4 @@
-# Documentación UML
+
 
 A continuación se muestran los diagramas utilizados en el sistema de reservas de aulas:
 
